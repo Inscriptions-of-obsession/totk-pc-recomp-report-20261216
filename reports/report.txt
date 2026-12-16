@@ -1,0 +1,106 @@
+# TotK Recomp problem report
+report_format: 1
+saved: 2026-12-16 13:37:37 (local time)
+build: 1.5.0-custom+3b9a51df
+game_version: 1.4.3
+trigger: settings menu
+problem_recorder: on
+player_position: -3256.82 224.96 -1764.18
+world_clock_s: 436.1
+
+## Mods (top of the order first)
+金手指: on
+
+## System and settings
+TotK Recomp system info
+OS: Windows 10.0.19045.6466
+CPU: 11th Gen Intel(R) Core(TM) i9-11980HK @ 2.60GHz, 16 logical processors
+RAM: 15.7 GB, 6.3 GB in use, the game 0.9 GB
+GPU: NVIDIA GeForce GTX 1080 Ti (vendor 0x10de, device 0x1b06), 11.1 GB device-local memory
+Driver: NVIDIA 582.78, driver version 0x91938000, Vulkan 1.4.312
+Settings with a value:
+  FPS_LIMIT = 60
+  FRAME_QUEUE = 1
+  FRAME_GEN = fsr3
+  BG_FPS = 30
+  GARMENT_MOTION = 1
+  REPLAY_ASYNC = 0
+  REPLAY_WORKERS = 0
+  FEEDBACK_R32_COPY = 0
+  SYNC_AHEAD = 1
+  PIPE_WAIT = default
+  PIPE_SKIP = fullscreen
+  LIB_PREBUILD = 1
+  BARRIER_MERGE = 1
+  ASTC = auto
+  MEMORY = auto
+  MEMX = 1
+  BIND_INC = 0
+  SPLIT_DRAWS = 64
+  VK_PRESENT = mailbox
+  WINDOW_SIZE = 1920x1080
+  FULLSCREEN = 1
+  PERF_OVERLAY = full
+  PROFILER_VIEW = both
+  OUTPUT_RES = 1920x1080
+  RENDER_SCALE = 100
+  DYNAMIC_RES = 0
+  UPSCALER = css
+  SHARPNESS = 20
+  SHADOW_RES = game
+  SHADOW_SCALE = 1
+  SHADOW_RANGE = 100
+  LOD_STEADY = 0
+  CONTACT_SHADOWS = 0
+  PCSS = 0
+  SCENE_UPSCALER = off
+  DLSS = dlaa
+  FSR_SHARPNESS = 80
+  REFLEX = boost
+  FXAA = 1
+  CEL_SHADING = 1
+  GTAO_QUALITY = medium
+  GTAO_RADIUS = 1
+  SMAA = ultra
+  MSAA = off
+  MSAA_SHADING = standard
+  SSR_QUALITY = low
+  SSGI_QUALITY = off
+  CSS_SHARPNESS = 0
+  NIS_SHARPNESS = 0
+  MAKO_SHARPNESS = 30
+  SUN_SHAFTS = 30
+  LANG = zh-Hans
+  OPERATION_MODE = docked
+  MENU_LANG = zh-Hans
+  AUTO_UPDATE = 1
+  AUDIO_CHANNELS = auto
+  GYRO_AUTO_BIAS = 1
+  GYRO_BIAS_X = -0.000484
+  GYRO_BIAS_Y = -0.013200
+  GYRO_BIAS_Z = -0.003392
+  GYRO_BIAS_PAD = Nintendo Switch Pro Controller #b123b0e4
+  RUMBLE_STRENGTH = 130
+  RUMBLE_TRIGGERS = 0
+  PAD_LAYOUT = nintendo
+  PROMPTS = xbox
+  MOUSE_SENS = 1
+  BIND_Y = key:mouse_l, pad:west
+  BIND_A = key:default, pad:east
+  BIND_B = key:default, pad:south
+  BIND_X = key:default, pad:north
+  RESTBL_CACHE = 0
+  TEX_HEAP_EXTRA_MB = 0
+  CHEAT_ARROWS = 1
+  CHEAT_HEALTH = 1
+  DURABILITY_NUMBERS = 1
+  DESCEND = 0
+  HIDE_ITEM_SPARKLE = 0
+  PASS_CRUMBS = 0
+  PROBLEM_REC = 1
+
+## Video
+frames: 300
+seconds: 19.9
+size: 854x480
+dropped_for_size: 0
