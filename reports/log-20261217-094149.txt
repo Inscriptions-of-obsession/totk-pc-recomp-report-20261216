@@ -1,0 +1,449 @@
+[host] cfg: read D:\game\Kingdomtears\rebuild\totk.ini: 86 keys
+[host] version: SLOPPY ADDITIONS fork 1.5.2-custom+f8311a11, game 1.4.3
+[host] power: OS power throttling: the opt-out was refused
+[host] power: not a hybrid CPU (16 logical processors, one efficiency class): no P-core preference
+[host] log: D:\game\Kingdomtears\rebuild/logs/totk.log
+[host] playtime: 24 h 12 min played before this run (D:\game\Kingdomtears\rebuild/profile/playtime.txt)
+[host] vk: inline compares and copies (TOTK_MEMX) on
+[host] vk: gpu 0: NVIDIA GeForce GTX 1080 Ti (type 2, api 1.4.312)
+[host] vk: gpu 1: Intel(R) UHD Graphics (type 1, api 1.4.323)
+[host] vk: gpu 2: Intel(R) UHD Graphics (type 1, api 1.4.323)
+[host] vk: using gpu 0: NVIDIA GeForce GTX 1080 Ti
+[host] mem: class discrete (device-local heap separate from host memory; device type 2 discrete, NVIDIA GeForce GTX 1080 Ti); heap 0 11107 MiB flags 0x1 DEVICE_LOCAL; heap 1 8044 MiB flags 0; heap 2 214 MiB flags 0x1 DEVICE_LOCAL
+[host] mem: types; 0 heap 1 flags 0; 1 heap 1 flags 0; 2 heap 1 flags 0; 3 heap 1 flags 0; 4 heap 1 flags 0; 5 heap 1 flags 0; 6 heap 1 flags 0; 7 heap 0 flags 0x1 DEVICE_LOCAL; 8 heap 1 flags 0x6 HOST_VISIBLE HOST_COHERENT; 9 heap 1 flags 0xe HOST_VISIBLE HOST_COHERENT HOST_CACHED; 10 heap 2 flags 0x7 DEVICE_LOCAL HOST_VISIBLE HOST_COHERENT
+[host] mem: mode mirror (auto, discrete gpu): pools used as buffers get a device-local mirror
+[host] nvn: TOTK_SYNC_AHEAD: a wait for the frame presented last waits for the frame before it (in place, with the back end's guards)
+[host] sync-ahead: in place (no shadow storage), memory mirror; guards: mirror syncs staged 1, write-backs merged 1, deswizzle of rewritten textures on the CPU 1, invalidates wait for the writer 1, one-off small targets 1, samples-passed reports 0; waits for the writing part 1; staged syncs past change masks 1
+[host] vk: GPU address map for device faults: off (TOTK_ADDR_REPORT=1 turns it on; it slows recording on some drivers)
+[host] vk: feedback loops: feedback layout + by-region barrier (attachmentFeedbackLoopLayout 1, dynamicRenderingLocalRead 1)
+[host] vk: msaa: mask=0xf (2x=1 4x=1 8x=1), sample_shading=1, depth_resolve_min=1
+[host] vk: ray query: unavailable (accel_struct 0, scratch_align 0, xfb 1, bda 1)
+[host] gfx_shader: translator identity fce84bf26aa7b62a (totk_xlate.id)
+[host] gfx_shader: cache pack D:\game\Kingdomtears\rebuild/shader-cache/shader-cache.pack: 119477 files
+[host] gfx_shader: host options f64=1 sbuf=16 sg=32,32,32: own shader cache keys
+[host] vk caps: NVIDIA GeForce GTX 1080 Ti, vendor 0x10de device 0x1b06, driver NVIDIA "582.78" (id 4, version 582.78.0.0, raw 0x91938000), api 1.4.312
+[host] vk caps: subgroup size 32, stages 0x3f3f, ops 0x7ff; size control 1 (32-32, required stages 0x3f3f)
+[host] vk caps: shaderFloat64 1 (enabled 1), storage buffer offset alignment 16 (device 16), uniform 256, maxPushDescriptors 32, provoking vertex ext 1 last 1
+[host] vk caps: ext index_type_uint8 khr 1 ext 1, attachment_feedback_loop_layout 1 dynamic_state 1, graphics_pipeline_library 1; depth attachment D16 y D24S8 y X8D24 y D32 y D32S8 y
+[host] vk caps: gpl yes fast-link yes (graphicsPipelineLibrary 1)
+[host] vk caps: fallbacks: float64 native, storage buffers rounded down to 16, subgroup pin 32 on stages 0x3f3f, translator subgroup vs/fs/cs 32/32/32
+[host] vk: GPU breadcrumbs on (VK_AMD_buffer_marker)
+[host] vk: pass marks off (TOTK_PASS_CRUMBS=0)
+[host] mem: device memory against system memory: commit (a 128 MiB device-local allocation took 129 MiB of process commit), reserve 1536 MiB (TOTK_MEM_RESERVE_MIB), pool mirrors down to 512 MiB (TOTK_MEM_MIRROR_FLOOR_MIB)
+[host] vk: staging pool created (2 blocks of 64 MiB kept)
+[host] vk: upload scratch pool created (2 blocks of 64 MiB kept)
+[host] vk: headroom: the next VMA block of each memory type in use is allocated on a background thread (TOTK_VRAM_HEADROOM=0 turns it off)
+[host] vk_pipeline: graphics pipeline library on: a draw whose pipeline is building gets a fast-linked one, the optimised build replaces it when done
+[host] vk_pipeline: stage-independent layouts: vertex set 0, fragment set 1, vertex set pushed; vertex outputs: union of paired fragment inputs
+[host] vk_pipeline: subgroup size 32-32, requiredSubgroupSizeStages 0x3f3f, pinning 32 on 0x3f3f
+[host] loaded main     at 0x7000000000 size 0x3adf000: 501149 relocations, 680 imports
+[host] loaded subsdk0  at 0x7003c00000 size 0x66c000: 19073 relocations, 663 imports
+[host] loaded sdk      at 0x7004400000 size 0xc55000: 34059 relocations, 8 imports
+[host] patches: fps60 on, realtime on, cloth on, bounce on, output off, scene off, shadow off, cascade off, grass off, steady off, garments on, fade on, fixres off, aspect off, fov off, mapview off, mouse_direct on, zstd on, climb on, optref on, ability on, report on, qstamp on, audiodrain on, shutter on, freecam off, lightning on, native_durability off, native_arrows off, native_zonai off, native_food off, native_shopping off, native_health off, native_stamina off, native_battery off, native_amiibo off, native_amiibo_rare_1 off, native_amiibo_rare_2 off, spurchime on, native_timestop off, native_fall_damage off, native_stealth off, native_damage_2 off, native_damage_4 off, native_damage_10 off, native_damage_30 off, native_glider_1_5 off, native_glider_2 off, native_glider_3 off, native_pickup_2 off, native_pickup_4 off, native_pickup_8 off, durability_numbers on, native_horse_stamina off, native_weapon_charge off, native_attack_speed_1_5 off, native_attack_speed_2 off, native_day_length_2 off, native_day_length_3 off, native_day_length_4 off, ultrahand on, exitbtn off, inv_cam off, cheat_1514e984 off, cheat_67f101d4 off, cheat_f95db234 off, cheat_9bb72bb2 off, cheat_817699a4 off, cheat_77cd3b1f off, cheat_88652f15 off, cheat_c260e27e off, cheat_f7c2c5bd off, cheat_ef893aaf off, cheat_8d4aff05 off, cheat_be76dbf3 off, cheat_1c40cd29 off, cheat_ffdbe47e off, cheat_b4e7d476 off, cheat_4001a04b off, cheat_6473fa75 off, cheat_bd413e95 off, cheat_e7ae7d04 off, cheat_8521aaaf off, cheat_65b7a85c off, cheat_f2186d29 off, cheat_a63ffd08 off, cheat_1f5cbd11 off, cheat_4cbd3a02 off, cheat_6b4a92ab off, cheat_579ea67f off, cheat_4484beae off, cheat_92b0d50d off, cheat_f1cdbb49 off, cheat_0752c36c off, cheat_c8746c93 off, cheat_fb183ad4 off, cheat_e7f7e24a off, cheat_d6d97cbb off, cheat_1230ef3c off, cheat_60c2bdb2 off, cheat_3bfa2525 off, cheat_1b4ee2f8 off, cheat_465d08f4 off, cheat_d63160e3 off, cheat_5d0ec3eb off, cheat_fb65fa18 off, cheat_6365e71f off, cheat_7ca63b55 off, cheat_2a8cd28f off, cheat_d0f02725 off, cheat
+[host] mods: 金手指: on, cheats, ok
+[host] mods: 1 folders in D:\game\Kingdomtears\rebuild/mods
+[host] gfx_shader: 28667 use masks read in 45 ms on a background thread (0 unreadable)
+[host] mods: the built-in Descend: 65692 bytes of main's data stored, off (descend = 0)
+[host] frame rate: limit 60 fps
+[host] frame rate: present interval 1..3 (above 30 fps), real-time step (5-frame average of display intervals, at most 1/15 s)
+[host] RomFS index D:\game\Kingdomtears\rebuild\romfs-index.bin: SHA-256 ok, 304243 files, 26007476 bytes
+[host] RomFS image D:\game\Kingdomtears\rebuild/romfs/romfs.bin: size ok (17052625232 bytes)
+[host] RomFS overlay: UI/LayoutArchive/Common.Product.140.Nin_NX_NVN.blarc.zs (6310355 bytes) replaces the original
+[host] vk_pipeline: cache read: 363.2 MB
+[host] RomFS overlay: Font/Font.Nin_NX_NVN.bfarc.zs (5643598 bytes) replaces the original
+[host] RomFS overlay: Font/Font_CNzh.Nin_NX_NVN.bfarc.zs (10519774 bytes) replaces the original
+[host] RomFS overlay: Font/Font_KRko.Nin_NX_NVN.bfarc.zs (7273892 bytes) replaces the original
+[host] RomFS overlay: Font/Font_TWzh.Nin_NX_NVN.bfarc.zs (14106066 bytes) replaces the original
+[host] RomFS overlay: Mals/CNzh.Product.142.sarc.zs (1629380 bytes) replaces the original
+[host] RomFS overlay: Mals/EUde.Product.142.sarc.zs (2171230 bytes) replaces the original
+[host] RomFS overlay: Mals/EUen.Product.142.sarc.zs (2042921 bytes) replaces the original
+[host] RomFS overlay: Mals/EUes.Product.142.sarc.zs (2055703 bytes) replaces the original
+[host] RomFS overlay: Mals/EUfr.Product.142.sarc.zs (2077714 bytes) replaces the original
+[host] RomFS overlay: Mals/EUit.Product.142.sarc.zs (1991228 bytes) replaces the original
+[host] RomFS overlay: Mals/EUnl.Product.142.sarc.zs (2002441 bytes) replaces the original
+[host] RomFS overlay: Mals/EUru.Product.142.sarc.zs (2064511 bytes) replaces the original
+[host] RomFS overlay: Mals/JPja.Product.142.sarc.zs (1945093 bytes) replaces the original
+[host] RomFS overlay: Mals/KRko.Product.142.sarc.zs (1620872 bytes) replaces the original
+[host] RomFS overlay: Mals/TWzh.Product.142.sarc.zs (1631449 bytes) replaces the original
+[host] RomFS overlay: 20 files from D:\game\Kingdomtears\rebuild/romfs-patches-xbox (4 not listed)
+[host] RomFS overlay: D:\game\Kingdomtears\rebuild/romfs-patches-xbox checked, 20 files, 135.2 MiB hashed in 0.14 s
+[host] RomFS overlay: Xbox button prompts (D:\game\Kingdomtears\rebuild/romfs-patches-xbox)
+[host] resolution: heaps grown: Graphics 251904 KiB, grass 9318 KiB, texture 0/0 KiB, growth 50176 KiB; commit 1406 MB of 22027 MB
+[host] resolution: HeapDef DynamicTextureAllocatorMem 113664 -> 163840 KiB, Graphics 201728 -> 251904 KiB
+[host] RomFS overlay: D:\game\Kingdomtears\rebuild/profile/resolution/Product.Nin_NX_NVN.HeapDef.byml.zs (1795 bytes, grown heaps) replaces the original
+[host] RomFS ready: 304243 files, 21 overlays, 0 added, 0.18 s
+[host] oe: operation mode reported to the game: docked (performance boost)
+[host] resolution: sun shadow map sized by the game (TOTK_SHADOW_RES=game)
+[host] resolution: output 1920x1080, scene 1920x1080; texture heap +50176 KiB
+[host] update: prepare started
+[host] cheats: 277178B7DBA1B6D4.txt in 1 mods: 60 cheats, 0 on; 49 code, 5 while buttons are held, 5 data, 0 master, 1 restore, 0 headings, 0 wait for a rebuild, 0 not supported
+[host] native cheats: comfortable temperature: this build has no native_temperature set (the game version has no sites for it): the switch stays off
+[host] native cheats: ignore gloom: this build has no native_gloom set (the game version has no sites for it): the switch stays off
+[host] native cheats: instant sage skills: this build has no native_sage_cd set (the game version has no sites for it): the switch stays off
+[host] native cheats: faster bow charge: this build has no native_bow_charge set (the game version has no sites for it): the switch stays off
+[host] native cheats: quickfire bow: this build has no native_quickfire set (the game version has no sites for it): the switch stays off
+[host] native cheats: Master Sword beam upgrade: this build has no native_sword_beam set (the game version has no sites for it): the switch stays off
+[host] native cheats: no climbing slip: this build has no native_no_slip set (the game version has no sites for it): the switch stays off
+[host] native cheats: climbing speed 2x: this build has no native_climb_speed set (the game version has no sites for it): the switch stays off
+[host] vk_pipeline: cache autosave runs beside builds (TOTK_PIPE_CACHE_LOCK=auto), at exit, and after 3 s without a new pipeline and 30 min since the last save, or after 32 min (TOTK_PIPE_SAVE_QUIET=1)
+[host] native cheats: swimming speed 3x: this build has no native_swim_speed set (the game version has no sites for it): the switch stays off
+[host] vk_pipeline: max push descriptors 32; dynamic vertex input 1, depth clamp 1, polygon mode 1, blend enable 1, blend equation 1, write mask 1, alpha to coverage 1; cache D:\game\Kingdomtears\rebuild/pipeline-cache.bin
+[host] native cheats: dive boost: this build has no native_dive_boost set (the game version has no sites for it): the switch stays off
+[host] native cheats: jump higher: this build has no native_jump_higher set (the game version has no sites for it): the switch stays off
+[host] native cheats: always run: this build has no native_always_run set (the game version has no sites for it): the switch stays off
+[host] native cheats: infinite Zonai duration: this build has no native_zonai_duration set (the game version has no sites for it): the switch stays off
+[host] native cheats: infinite food buff timer: this build has no native_buff_timer set (the game version has no sites for it): the switch stays off
+[host] native cheats: free upgrades: this build has no native_free_upgrades set (the game version has no sites for it): the switch stays off
+[host] native cheats: show all shrines and caves: this build has no native_show_shrines set (the game version has no sites for it): the switch stays off
+[host] native cheats: show all Korok seeds: this build has no native_show_koroks set (the game version has no sites for it): the switch stays off
+[host] native cheats: no Zonai spawn limit: this build has no native_zonai_limit set (the game version has no sites for it): the switch stays off
+[host] native cheats: instant Blood Moon: this build has no native_blood_moon set (the game version has no sites for it): the switch stays off
+[host] native cheats: 39 switches, 20 in this build
+[host] native cheats: all switches are off at boot
+[host] kwork: lock waiter list, host-function index, unchanged used_at left unwritten off (TOTK_KWORK)
+[host] plt-direct: main: 650 stubs bound at lift time; GOT holds the bound function 512, a host function 138, another word 0
+[host] plt-direct: subsdk0: 3817 stubs bound at lift time; GOT holds the bound function 3809, a host function 8, another word 0
+[host] plt-direct: sdk: 7832 stubs bound at lift time; GOT holds the bound function 7752, a host function 80, another word 0
+[host] gfx_shader: recording answers met in play to D:\game\Kingdomtears\rebuild/shader-answers.bin (10130 records, 9250 programs recorded before)
+[host] gfx_shader: 4 gradient samples now read their derivatives per coordinate
+[host] gfx_shader: 4 gradient samples now read their derivatives per coordinate
+[host] gfx_shader: 8 gradient samples now read their derivatives per coordinate
+[host] vk_scene: audit tonemap shader matched in SDR/HDR (#1)
+[host] vk_color: SDR tonemap shader runs as shaders/sdr_tonemap.frag (#1)
+[host] gfx_shader: 4 gradient samples now read their derivatives per coordinate
+[host] gfx_shader: prewarm: 9113 shaders named by pipeline keys (0 not available), 21157 other stored inputs (21157 cached); 0 translated, 0 failed, with up to 8 translators and 16 threads, in 110 ms
+[host] vk_pipeline: vertex output unions: 4845 vertex shaders, 7.17 locations each; 7724 pairs read 6.38 each
+[host] vk_pipeline: 4 background graphics pipeline workers
+[host] vk_pipeline: discard as demote: off, for discards a derivative follows (shaderDemoteToHelperInvocation 1, TOTK_DEMOTE)
+[host] vk_pipeline: discard as demote: off, for discards a derivative follows (shaderDemoteToHelperInvocation 1, TOTK_DEMOTE)
+[host] vk_pipeline: prewarm: 7724 records in D:\game\Kingdomtears\rebuild/pipeline-keys.bin: 7724 pipelines built, 0 failed, 0 already built, 0 dropped (shader neither cached nor stored); shaders 520 ms, pipelines 512 ms on 16 threads, total 1032 ms
+[host] gfx_shader: warm list: 30266 variants (10130 met in play, 29239 prepared)
+[host] vk_pipeline: stage library prebuild: 257 compute pipelines and 0 recorded variants' libraries (TOTK_LIB_PREBUILD_KEEP 0) on 4 idle-priority threads; library state clamp 0, polygon mode 0, depth -w..w 1, samples 1
+[host] boot: guest starts 1642 ms after process start (645 ms of it waiting for the prewarm)
+[host] kernel: asynchronous preemption of virtual cores on (first after 250 us, TOTK_AP_FIRST_US), priority inheritance and preemption disable on (TOTK_ASYNC_PREEMPT=0 turns all off); preempt requests honoured at host call returns on (TOTK_HOST_CHECKPOINT); lifted code exe+0x1470-exe+0xa7cdd10
+[host] boot: ENTER nn::init::Start at sdk+0x110ee0 (_ZN2nn4init5StartEmmPFvvES2_S2_+0), main thread 0x1001
+[host] ENTER nnosInitialize
+[host] RETURN nnosInitialize
+[host] boot: rtld callback: modules linked
+[host] ENTER nninitInitializeSdkModule
+[host] diag: host diagnostics
+[host] oe: application environment: a local host process
+[host] aoc: no add-on content
+[host] err: error contexts stay local
+[host] pctl: no parental controls
+[host] diag: the host crash reporter observes aborts
+[host] RETURN nninitInitializeSdkModule
+[host] ENTER nninitStartup
+[Memory Profile] ProgramSize : 80347136, Total Available Memory : 3497000960, Total Used Memory : 81399808 
+[host] memory: SetHeapSize 0x88400000 (2180 MiB): heap region 0x100000000, pool 0xd0700000, image 0x4da0000, alias in use 0x1000
+[host] RETURN nninitStartup
+[host] boot: ENTER main DT_INIT (10717 init_array entries)
+[host] main data permission +0x3569000 size 0x422000 perm 1
+boot: DT_INIT main state=2 (10717)
+[host] boot: ENTER subsdk0 DT_INIT (45 init_array entries)
+[host] subsdk0 data permission +0x522000 size 0x24000 perm 1
+boot: DT_INIT subsdk0 state=2 (45)
+[host] boot: ENTER sdk DT_INIT (83 init_array entries)
+[host] sdk data permission +0xb30000 size 0x3d000 perm 1
+boot: DT_INIT sdk state=2 (83)
+[host] ENTER nnMain
+[host] oe: focus handling mode 2 from main+0xbdb488
+[host] fs mount content: -> RomFS
+[host] oe: application environment: a local host process
+[host] oe: performance request mode 0 configuration 0x92220008: the host OS schedules the CPU
+[host] zstd: 1 calls on the host, 0.0 MiB in, 0.0 MiB out, 0 ms (check mode: the guest decoder 0 ms); 0 to the guest decoder, 0 in place in the guest, 0 with the core given up
+[host] nv: graphics work memory 0x130b04000+0x1000000 recorded
+[host] vk: the completion thread publishes done before the frees, which run after it and outside cmd_lock (TOTK_DONE_FIRST=1)
+[host] vk: ASTC compute decoder ready (pipeline built in 0.9 ms)
+[host] vk: TOTK_ASTC_BC unset: BC3 off (largest device-local heap 11107 MiB)
+[host] vk: ASTC textures: gpu (textureCompressionASTC_LDR 0)
+[host] vk: headroom: a 64 MiB block of memory type 7 allocated ahead (1 so far; 4 allocations of 32 MiB or more on other threads)
+[host] kernel: waits poll 20 us before they sleep (TOTK_KSPIN_US, 16 logical processors)
+[host] hid: controllers initialized (one connected full-key controller)
+[host] vk_pipeline: stage library prebuild done: 257 of 257 variants in 59 ms; kept: vertex 0 built (avg 0.0 ms), 0 there; fragment 0 built (avg 0.0 ms), 0 there; compute 257 built (avg 0.7 ms), 0 there; driver cache only: vertex 0 (avg 0.0 ms), fragment 0 (avg 0.0 ms), compute 0 (avg 0.0 ms); 0 failed, 0 not in the shader cache, 0 vertex/fragment skipped (graphics pipeline library off), 0 skipped (the driver crashed on them before, shader-prepare-skip.txt); process working set 2027 MB
+[host] zstd: host dictionary 0 for DDict 0x1356f9418: 131072 bytes at 0x1356d9400, id 3
+[host] zstd: host dictionary 1 for DDict 0x1356ac2d8: 131072 bytes at 0x13568c2c0, id 1
+[host] kernel: interrupt 0x100e p47 at exe+0xc348f rsp 0xbee93ff528 for 0x1001 p44
+[host] kernel: interrupt 0x100e p47 at exe+0xc3478 rsp 0xbee93ff528 for 0x1001 p44
+[host] kernel: interrupt 0x100e p47 at exe+0xc3609 rsp 0xbee93ff528 for 0x1001 p44
+[host] kernel: interrupt 0x100e p47 at exe+0xc36ba rsp 0xbee93ff528 for 0x1001 p44
+[host] kernel: interrupt 0x100e p47 at exe+0xc37a3 rsp 0xbee93ff528 for 0x1001 p44
+[host] kernel: interrupt 0x100e p47 at exe+0xc3387 rsp 0xbee93ff528 for 0x1001 p44
+[host] kernel: interrupt 0x100e p47 at exe+0xc36b7 rsp 0xbee93ff528 for 0x1001 p44
+[host] kernel: interrupt 0x100e p47 at exe+0xc34ab rsp 0xbee93ff528 for 0x1001 p44
+[host] kernel: interrupt 0x100e p47 at exe+0xc3820 rsp 0xbee93ff528 for 0x1001 p44
+[host] kernel: interrupt 0x100e p47 at exe+0xc35a6 rsp 0xbee93ff528 for 0x1001 p44
+[host] nvn: CPU-visible physical pool 0000000149EC3000 (flags 0x18c, size 0xa000000) keeps the game's storage
+[host] vk: replay on the submitting thread (TOTK_REPLAY_ASYNC=0, TOTK_REPLAY_QUEUE_POOL_FINI=0, TOTK_REPLAY_QUEUE_WRITE_TEXELS=0)
+[host] vk: texture aliases: a new image takes the live image's content
+[host] vk: shadow map scale 1
+[host] vk: 3D BC textures have no block views (TOTK_BLOCK_VIEWS_3D=0); 2D BC textures get block views (renderable) (TOTK_BLOCK_VIEWS_2D=1)
+[host] vk: texture pool: blocks of 64 MiB in memory type 7; images of 16 MiB or more get memory of their own (TOTK_TEX_BLOCK_MIB)
+[host] nvn: end hand-over (TOTK_REC_COPY): EndRecording hands a recording buffer its records fill over as the copy
+[host] pl: shared font 0 (standard.bfttf): 2053628 bytes from D:\game\Kingdomtears\rebuild/shared-fonts/0-standard.bfttf
+[host] ipc: opened service audren:u
+[host] audio: TOTK_AUDIO_CHANNELS=auto: device '扬声器 (HECATE G1 PRO GAMING HEADSET)' has 2 channels, output stereo
+[host] audio: SDL device '扬声器 (HECATE G1 PRO GAMING HEADSET)' opened, 48000 Hz stereo float (device 2 channels), prefill 20 ms, device period 480 frames; the device paces rendering at 20.0 ms queued
+[host] audren: renderer open 48000 Hz x240, mix buffers 72, voices 96, effects 16, submixes 11, sinks 2, splitters 96/384, REV15, work buffer 0x1828a9000+0x10000
+[host] audren: RequestUpdate cmd 4 in=0x1828e7000+0x20350 out=0x182914ee0+0x2950 perf=0+0 (a1 b2 x0 c0)
+[host] audren: update REV15 sizes behavior=16 pools=12800 voices=37632 channels=10752 effects=3072 mixes=2384 sinks=640 perf=16 splitters=64544 render=0 total=131920 out=10576 perf_out=0
+[host] audio: device sink has 6 inputs, output stereo
+[host] kernel: interrupt 0x102d p57 at exe+0x6b5e3d rsp 0xc0693ff770 for 0x1007 p47
+[host] kernel: interrupt 0x100e p47 at exe+0xc37a9 rsp 0xbee93ff528 for 0x1027 p32
+[host] kernel: interrupt 0x100e p47 at exe+0xc37b5 rsp 0xbee93ff528 for 0x1027 p32
+[host] kernel: interrupt 0x100e p47 at exe+0xc33c8 rsp 0xbee93ff528 for 0x1027 p32
+[host] host save recovery: deleted the last run's working copy (changes after its last Commit)
+[host] fs: boot snapshot 20261217-014125-520-boot (43 files, 17.5 MiB)
+[host] host save storage: D:\game\Kingdomtears\rebuild/profile/save/1bfb0ebb6653053a37150b478023bd65
+[host] host save working copy: 43 files, 17.5 MiB
+[host] fs mount save: -> D:\game\Kingdomtears\rebuild/profile/save-tx/work
+[host] kernel: interrupt 0x1015 p58 at exe+0xa576f90 rsp 0xbf593ff650 for 0x1027 p32
+[host] fs mount savt: -> D:\game\Kingdomtears\rebuild/profile/temp
+[host] fs mount savct: -> D:\game\Kingdomtears\rebuild/profile/cache/0
+[host] fs unmount savct
+[host] fs mount savct: -> D:\game\Kingdomtears\rebuild/profile/cache/0
+[host] fs unmount savct
+[host] fs mount savc: -> D:\game\Kingdomtears\rebuild/profile/cache/0
+[host] fs commit save: 43 files, 1 changed (0.0 MiB written), 42 unchanged, in 49 ms
+[host] nvn: calls by reference (TOTK_REC_COPY): CallCommands of a recording without deferred binds or fence syncs goes by reference
+[host] kernel: interrupt 0x100b p47 at exe+0xc26ac rsp 0xbeb93ff818 for 0x1027 p32
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d435ed rsp 0xbf293ff250 for 0x1008 p47
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d436e7 rsp 0xbf293ff250 for 0x1008 p47
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d439d4 rsp 0xbf293ff250 for 0x1027 p32
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d4363f rsp 0xbf293ff250 for 0x1008 p47
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d43914 rsp 0xbf293ff250 for 0x1008 p47
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d43136 rsp 0xbf293ff250 for 0x1008 p47
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d430de rsp 0xbf293ff250 for 0x1008 p47
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d436e3 rsp 0xbf293ff250 for 0x1008 p47
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d439dd rsp 0xbf293ff250 for 0x1027 p32
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d43607 rsp 0xbf293ff250 for 0x1027 p32
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d439e8 rsp 0xbf293ff250 for 0x1027 p32
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d435e7 rsp 0xbf293ff250 for 0x1027 p32
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d439dd rsp 0xbf293ff250 for 0x1008 p47
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d436ff rsp 0xbf293ff250 for 0x1008 p47
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d439d4 rsp 0xbf293ff250 for 0x1008 p47
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d436d1 rsp 0xbf293ff250 for 0x1008 p47
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d4370e rsp 0xbf293ff250 for 0x1027 p32
+[host] kernel: interrupt 0x1012 p52 at exe+0x1d439dd rsp 0xbf293ff250 for 0x1008 p47
+[host] kernel: interrupt 0x1012 p52 at exe+0x2a2987d rsp 0xbf293ff2a0 for 0x1008 p47
+[host] vk: released textures under VRAM pressure: dropped above 90%; above 256 MiB of them: dropped (TOTK_TEX_RELEASED_MIB)
+[host] input: BIND_A = key:default, pad:east
+[host] input: BIND_B = key:default, pad:south
+[host] vk_rec: the replay's Vulkan commands are made by a recorder thread
+[host] input: BIND_X = key:default, pad:north
+[host] vk_rec: the recorder polls 60 us before it sleeps (TOTK_REC_SPIN_US)
+[host] input: BIND_Y = key:mouse_l, pad:west
+[host] vk_rec: head published every 64 words (TOTK_REC_PUB)
+[host] vk_exec: shader memo keyed on what the lookup reads (TOTK_DRAW_MEMO: shader key) on
+[host] vk_exec: feedback scan of the changed handles only (TOTK_DRAW_MEMO: feedback key) on
+[host] vk_exec: per-draw cuts (TOTK_DRAWCUT) on
+[host] input: gamepad layout nintendo (pad_layout = nintendo)
+[host] vk_exec: resolve cache by pool range, paired shader lookups and per-draw memo prefetches (TOTK_DRAW_MEMO: draw rest) on
+[host] menu_cursor: on for 1.4.3 (TOTK_MENU_CURSOR=0 turns it off)
+[host] vk_exec: incremental draw preparation (TOTK_BIND_INC) off
+[host] hid: the game asked for its six-axis sensor (first handle 0x20003)
+[host] vk_exec: texture storage checks only where the write-watch stamps moved (TOTK_TEXCHK_PUSH) on
+[host] hid: rumble strength 130%, curve 0.60, triggers off
+[host] hid: the game asked for its vibration devices (first handle 0x3)
+[host] vk_usnap: snapshot from the submit's uniform binds, key sort, resolve memo, write prune and direct index (TOTK_USNAP_FAST: usnap fast) on
+[host] hid: the game started the six-axis sensor (handle 0x20003)
+[host] vk_usnap: region hint (TOTK_USNAP_FAST: usnap hint) on; it serves only submissions built the old way, the others look regions up in the direct index
+[host] hid: the game initialized its vibration devices (handle 0x3)
+[host] vk_usnap: uniform binds take their snapshot region at the snapshot build (TOTK_USNAP_FAST: usnap binds) on
+[host] hid: six-axis read with no motion samples: at rest (16 states)
+[host] vk: replay command buffer split every 64 draws between passes, parts of at least 1000 us
+[host] vk_rec: a part the recorder records is begun, ended and submitted by the recorder (TOTK_REC_END=1)
+[host] hid: first vibration value from the game: left 0.00@160 Hz 0.00@320 Hz
+[host] sync-ahead: timestamps the game reads before their frame is done read as the newest one written at the frame wait: on
+[host] vk_usnap: new arena of 4.0 MiB
+[host] vk: texture 0x800978fe00 (1920x1080 fmt 0x3f) cannot alias its pool memory; own memory instead
+[host] prepo: play report kept local (not sent), 1 so far
+[host] vk: anisotropic filtering: the game's
+[host] vk_exec: shaders chosen by program objects (TOTK_PROG_TRIM: program objects) on
+[host] vk: block-linear textures deswizzle on the GPU where the storage is an imported pool
+[host] vk: deswizzle: 1 regions, 0.0 MiB of block-linear storage deswizzled on the GPU so far
+[host] vk_exec: draw trims (TOTK_PROG_TRIM: draw trim) on
+[host] vk_exec: draws skipped while their pipeline builds: those and full-screen draws (TOTK_PIPE_SKIP=fullscreen)
+[host] vk_exec: pipeline memo across dynamic-state-only changes (TOTK_PIPE_KEEP: pipeline keygen) on
+[host] vk_pipeline: a draw that waits for its pipeline has its libraries built in parallel on the workers, ahead of other jobs
+[host] vk_exec: vertex input kept with the pipeline instance (TOTK_PIPE_KEEP: vertex input) on
+[host] vk_exec: descriptor set template writes are made by the recorder thread (TOTK_REC_COPY: descriptor writes)
+[host] vk_exec: barrier before vertex-stage storage reads in a pass off
+[host] kernel: interrupt 0x1014 p58 at exe+0x22f8b3d rsp 0xbf493ff2f0 for 0x1007 p49
+[host] kernel: interrupt 0x1014 p58 at exe+0x22f7a07 rsp 0xbf493ff2f0 for 0x1038 p44
+[host] gfx: window gained the focus at 2026-12-17 09:41:25 local time
+[host] kernel: interrupt 0x1014 p58 at exe+0x22fa0d4 rsp 0xbf493ff2f0 for 0x1037 p44
+[host] loadwin: the game window opened 2848 ms after the process start (the recent starts: 2390 ms)
+[host] gfx: monitor refresh rate 120.000 Hz
+[host] kernel: interrupt 0x1014 p58 at exe+0x22f8c7b rsp 0xbf493ff2f0 for 0x1027 p32
+[host] vk_scene: audit swapchain surface (5 formats): 10bit_sdr(A2B10G10R10+SRGB)=1 hdr10=0
+[host] vk_color: 10-bit SDR swapchain selected (A2B10G10R10_UNORM + SRGB_NONLINEAR)
+[host] kernel: interrupt 0x1014 p58 at exe+0x22f8dbd rsp 0xbf493ff2f0 for 0x1028 p31
+[host] input: gamepad "Nintendo Switch Pro Controller" 057e:2009 (rumble, gyro and accelerometer, east button labelled A)
+[host] input: gyro bias loaded from totk.ini for Nintendo Switch Pro Controller
+[host] input: motion sensors on (gyro 200 Hz, accelerometer 200 Hz)
+[host] gfx: present mode mailbox (TOTK_VK_PRESENT=mailbox)
+[host] gfx: window 1920x1080 at DPI 120, swapchain 1920x1055 format 64
+[host] resolution: dynamic resolution off: the scene stays at 100 %
+[host] menu: font atlas at 26.0 px (26 x 1.000), texture 2048x2048, base font built-in Roboto, menu language zh-Hans first, language names from 4 of 4 system fonts
+[host] report: problem recorder on (last 20 s of video kept)
+[host] vk_prof: GPU pipeline profiler ready (64-bit timestamps, 1.000 ns/tick, 6 ring slots)
+[host] mem: write-back merge on (TOTK_WB_MERGE)
+[host] input: gamepad layout nintendo (pad_layout = nintendo)
+[host] hid: first six-axis read with live motion (16 samples)
+[host] vk: headroom: a 64 MiB block of memory type 7 allocated ahead (2 so far; 7 allocations of 32 MiB or more on other threads)
+[host] vk_usnap: new arena of 4.0 MiB
+[host] hdr/sdr10: the present reads the game's float picture (fmt 122)
+[host] mem: teardowns of pools with shadow storage wait for their newest reader only (TOTK_POOL_FINI_LAST=1)
+[host] zstd: host dictionary 2 for DDict 0x1356d2b78: 131072 bytes at 0x1356b2b60, id 2
+[host] vk: linear textures copied on the GPU from the pool: on (TOTK_TEX_RAW)
+[host] vk: ASTC: 149 regions, 134.2 M texels decoded on the GPU so far
+[host] vk: ASTC: 1331 regions, 169.2 M texels decoded on the GPU so far
+[host] vk: 3D BC render target 32x32x32 level 0 drawn through a 8x8 x 32 stand-in (format 95)
+[host] vk: 3D BC render target 32x32x32 level 1 drawn through a 4x4 x 16 stand-in (format 95)
+[host] vk: 3D BC render target 32x32x32 level 2 drawn through a 2x2 x 8 stand-in (format 95)
+[host] vk: 3D BC render target 32x32x32 level 3 drawn through a 1x1 x 4 stand-in (format 95)
+[host] vk: 3D BC render target 32x32x32 level 4 drawn through a 1x1 x 2 stand-in (format 95)
+[host] vk: 3D BC render target 32x32x32 level 5 drawn through a 1x1 x 1 stand-in (format 95)
+[host] vk: 3D BC render target 64x64x64 level 0 drawn through a 16x16 x 64 stand-in (format 95)
+[host] vk: 3D BC render target 64x64x64 level 0 drawn through a 16x16 x 64 stand-in (format 95)
+[host] vk: 3D BC render target 64x64x64 level 0 drawn through a 16x16 x 64 stand-in (format 95)
+[host] vk: 3D BC render target 64x64x64 level 0 drawn through a 16x16 x 64 stand-in (format 95)
+[host] vk: 3D BC render target 32x32x32 level 0 drawn through a 8x8 x 32 stand-in (format 95)
+[host] vk_scene: the game's environment cube found (64x64x6, 4 levels, fmt=122)
+[host] vk: texture 0x8000004200 (64x64 fmt 0x3f) cannot alias its pool memory; own memory instead
+[host] vk: texture 0x8000004200 (32x32 fmt 0x3f) cannot alias its pool memory; own memory instead
+[host] vk: texture 0x8000004200 (16x16 fmt 0x3f) cannot alias its pool memory; own memory instead
+[host] vk: texture 0x8000004200 (8x8 fmt 0x3f) cannot alias its pool memory; own memory instead
+[host] vk: texture 0x8000870200 (480x270 fmt 0x3f) cannot alias its pool memory; own memory instead
+[host] vk: texture 0x80009b0600 (320x180 fmt 0x25) cannot alias its pool memory; own memory instead
+[host] vk: texture 0x8001270a00 (1920x1080 fmt 0x25) cannot alias its pool memory; own memory instead
+[host] vk: texture 0x8002350e00 (1920x1080 fmt 0xa) cannot alias its pool memory; own memory instead
+[host] vk: headroom: a 64 MiB block of memory type 7 (texture pool) allocated ahead (3 so far; 12 allocations of 32 MiB or more on other threads)
+[host] vk: texture 0x8002e19200 (960x540 fmt 0x34) cannot alias its pool memory; own memory instead
+[host] vk: texture 0x8003125600 (480x270 fmt 0x34) cannot alias its pool memory; own memory instead
+[host] vk_scene: audit G-buffer 1920x1080 ncolor=8 depth=126: [0]=fmt:37 [1]=fmt:43 [2]=fmt:0 [3]=fmt:37 [4]=fmt:0 [5]=fmt:122 [6]=fmt:0 [7]=fmt:100
+[host] vk_scene: audit shadow cascade pass 424x424 layers=1 depth_fmt=124
+[host] vk: texture 0x8004786e00 (480x270 fmt 0xa) cannot alias its pool memory; own memory instead
+[host] vk: texture 0x800456aa00 (480x270 fmt 0x3f) cannot alias its pool memory; own memory instead
+[host] vk: texture 0x8004402600 (480x270 fmt 0x25) cannot alias its pool memory; own memory instead
+[host] vk: texture 0x8004786e00 (120x67 fmt 0x25) cannot alias its pool memory; own memory instead
+[host] vk: texture 0x8004786e00 (480x270 fmt 0x25) cannot alias its pool memory; own memory instead
+[host] vk_scene: audit half-res lighting pass 960x540 (8 targets, [0]=fmt:37)
+[host] vk_scene: audit lighting composite 1920x1080 scene_fmt=122 depth_fmt=124
+[host] vk_scene: audit tonemap draw -> target 1920x1080 fmt=122 nvn_fmt=0x3f ncolor=1 depth_fmt=126
+[host] vk_color: allocated 16F scene alias A + scratch C (1920x1080, RGBA16F, slot 0)
+[host] vk: wb_eager: blocking write-back of 0x137f87000 size 128 fmt 0x25: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x137f87080 size 128 fmt 0x2e: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x137f87100 size 128 fmt 0x25: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x1a7d2b000 size 524288 fmt 0x29: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x1a87c0000 size 89600 fmt 0x1: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x1a87d7000 size 32256 fmt 0x49: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x1a8c8e000 size 131072 fmt 0x49: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x1a8cf0000 size 131072 fmt 0x49: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x1a8d52000 size 131072 fmt 0x49: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x1a8db4000 size 131072 fmt 0x49: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x1a8de6000 size 16384 fmt 0x49: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x1a7e2c000 size 98304 fmt 0x6: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x1a7e45000 size 24576 fmt 0x6: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x1a8066000 size 1048576 fmt 0x12: no snapshot
+[host] mem: system memory limits the device-local budget: 2001 MiB in use, 2835 MiB more beyond a reserve of 1536 MiB (logged once)
+[host] vk: wb_eager: blocking write-back of 0x1a7774d00 size 128 fmt 0x2e: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x1a7774d80 size 128 fmt 0x2e: no snapshot
+[host] oe: the game finished its startup logo
+[host] vk: headroom: a 64 MiB block of memory type 7 (texture pool) allocated ahead (4 so far; 13 allocations of 32 MiB or more on other threads)
+[host] memory: guest reads checked by the layout 13266, by the OS 1024
+[host] fs commit save: 43 files, none changed, in 30 ms
+[host] memory: guest reads checked by the layout 18410, by the OS 2048
+[host] mem: pool teardowns wait for a queue marker outside the queue lock (TOTK_POOL_FINI_MARKER=1)
+[host] kernel: frame 600: asynchronous preemption: 82 interrupted, 82 cores given up there; refused: 39 in a host call, 6 outside game code, 0 preemption disabled, 0 failed; 32104 waits ended in the first spin; SVC 0x36 0; cores given up at host call returns 9686
+[host] mem: mirror frame 600: pools 54, 86.0 MiB device-local; stay imported: budget 0 (0.0 MiB), untracked 0, overlapping 0, failed 0, retried 0, made 0; per frame: submits 1.00, syncs 15.1, upload 0.314 MiB in 1.5 ranges, first use 0.10 pools 0.177 MiB, write-back 0.000 MiB in 0.0 ranges, merge 0.091 MiB in 4.1 dispatches (snapshots 0.091 MiB, new buffers 0.01), flush calls 17.4 (0.498 MiB), queries 6.7 pre-snap (39.8 MiB) + 0.1 sync, prologues 1.41, tracking cpu 0.160 ms (pre-snap 0.157, syncs 0.004); in free block space past the VRAM test 0 (0.0 MiB); 292 MiB free inside VMA's device-local blocks, 78 of it in the texture pool's
+[host] mem: mirror frame 600: upload sources per frame, overlaps counted twice: written pages 0.137 MiB; flush ranges 0.09, 0.000 MiB, from 0.1 flushes of 0.000 MiB
+[host] mem: census at frame 600: import 1476 pools 1044.6 MiB (0 without a GPU buffer), physical 1 pools 160.0 MiB, virtual 1 pools 160.0 MiB of address space; 0 objects deferred off the recording thread during a recording
+[host] mem: commit at frame 600: this process 7130 MB, the system 16610 of 20983 MB; room for device memory 2837 MiB
+[host] mem: heap 0 (flags 0x1) at frame 600: vma 80 blocks 1782 MiB, 498 allocations 1495 MiB; driver usage 2167 of 10339 MiB
+[host] mem: heap 1 (flags 0) at frame 600: vma 5 blocks 176 MiB, 12 allocations 18 MiB; driver usage 1327 of 7386 MiB
+[host] mem: heap 2 (flags 0x1) at frame 600: vma 1 blocks 13 MiB, 3 allocations 8 MiB; driver usage 14 of 200 MiB
+[host] mem:   import 0x22 CPU_UNCACHED|GPU_CACHED: 417 pools, 72.6 MiB
+[host] mem:   import 0x21 CPU_NO_ACCESS|GPU_CACHED: 375 pools, 59.1 MiB
+[host] mem:   import 0x12 CPU_UNCACHED|GPU_UNCACHED: 6 pools, 35.5 MiB
+[host] mem:   import 0xa1 CPU_NO_ACCESS|GPU_CACHED|COMPRESSIBLE: 213 pools, 11.3 MiB
+[host] mem:   import 0x24 CPU_CACHED|GPU_CACHED: 419 pools, 802.5 MiB
+[host] mem:   physical 0x18c CPU_CACHED|GPU_NO_ACCESS|COMPRESSIBLE|PHYSICAL: 1 pools, 160.0 MiB
+[host] mem:   import 0x61 CPU_NO_ACCESS|GPU_CACHED|SHADER_CODE: 34 pools, 54.1 MiB
+[host] mem:   import 0x62 CPU_UNCACHED|GPU_CACHED|SHADER_CODE: 12 pools, 9.5 MiB
+[host] mem:   virtual 0x2a1 CPU_NO_ACCESS|GPU_CACHED|COMPRESSIBLE|VIRTUAL: 1 pools, 160.0 MiB
+[host] mem: traffic not counted (TOTK_DRAWCUT on; =0 counts it)
+[host] menu: 0.415 ms CPU per open frame (layout and recording, mean of 600)
+[host] motion: gyro drift at rest learned: -0.00950 -0.00116 0.00065 rad/s, taken off on top of the calibrated bias
+[host] zstd: 16384 calls on the host, 285.9 MiB in, 656.0 MiB out, 739 ms (check mode: the guest decoder 0 ms); 0 to the guest decoder, 0 in place in the guest, 768 with the core given up
+[host] nvn: packaged texture data: 1 initializations, 1 onto their own storage (copy skipped)
+[host] nvn: packaged texture data: 2 initializations, 2 onto their own storage (copy skipped)
+[host] nvn: packaged texture data: 4 initializations, 4 onto their own storage (copy skipped)
+[host] nvn: packaged texture data: 8 initializations, 8 onto their own storage (copy skipped)
+[host] nvn: packaged texture data: 16 initializations, 16 onto their own storage (copy skipped)
+[host] nvn: packaged texture data: 32 initializations, 32 onto their own storage (copy skipped)
+[host] nvn: packaged texture data: 64 initializations, 64 onto their own storage (copy skipped)
+[host] nvn: packaged texture data: 128 initializations, 128 onto their own storage (copy skipped)
+[host] nvn: packaged texture data: 256 initializations, 256 onto their own storage (copy skipped)
+[host] vk: headroom: a 64 MiB block of memory type 7 (texture pool) allocated ahead (5 so far; 13 allocations of 32 MiB or more on other threads)
+[host] nvn: packaged texture data: 512 initializations, 512 onto their own storage (copy skipped)
+[host] vk: ASTC: 2338 regions, 180.0 M texels decoded on the GPU so far
+[host] vk: deswizzle: 4931 regions, 296.8 MiB of block-linear storage deswizzled on the GPU so far
+[host] vk: ASTC: 3402 regions, 182.9 M texels decoded on the GPU so far
+[host] vk: ASTC: 4612 regions, 225.2 M texels decoded on the GPU so far
+[host] vk: wb_eager: blocking write-back of 0x137f87100 size 128 fmt 0x25: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x138051000 size 214528 fmt 0xd: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x1383b2000 size 214528 fmt 0xd: no snapshot
+[host] vk: wb_eager: blocking write-back of 0x1383e7000 size 214528 fmt 0xd: no snapshot
+[host] vk: headroom: a 64 MiB block of memory type 7 (texture pool) allocated ahead (6 so far; 14 allocations of 32 MiB or more on other threads)
+[host] frame step: world clock starts at present 806, 15.03 s after the guest started (the player at -1380.0 192.1 -748.3)
+[host] waits: at frame 807 (n / sum / max): done publish 1613 / 7.3 ms / max 2.60 ms; fence waits past the GPU 6 / 0.1 ms / max 0.03 ms; pool teardown drain 5 / 0.6 ms / max 0.41 ms; queue lock 5 / 39.6 ms / max 34.17 ms; queue lock during a teardown 0 / 0.0 ms / max 0.00 ms; texture lock (register/release) 593 / 73.6 ms / max 18.01 ms; pipeline cache copy 0 / 0.0 ms / max 0.00 ms; builds waiting for the copy 0 / 0.0 ms / max 0.00 ms; completion callbacks 807 / 6.9 ms / max 2.60 ms; completion frees 1629 / 39.4 ms / max 7.24 ms; upload lock 1 / 0.0 ms / max 0.00 ms; guest-written gen lock 2 / 2.6 ms / max 2.59 ms; occlusion query read 0 / 0.0 ms / max 0.00 ms; occlusion counter write 0 / 0.0 ms / max 0.00 ms
+[host] waits: completion callbacks by function (exe offset: n / sum / max): +0xaa9e0d0 177 / 11.5 ms / max 1.31 ms; +0xaa40d50 806 / 4.3 ms / max 2.59 ms; +0xaa9c400 1024 / 2.6 ms / max 0.04 ms; +0xaa70f80 13161 / 1.2 ms / max 0.00 ms; +0xaa70e60 4030 / 0.4 ms / max 0.01 ms; +0xaa9ad50 805 / 0.3 ms / max 0.00 ms
+[host] cloth: refined 5 points / 3 faces to 12 / 12
+[host] vk: deswizzle: 8192 regions, 334.6 MiB of block-linear storage deswizzled on the GPU so far
+[host] vk: headroom: a 64 MiB block of memory type 7 (texture pool) allocated ahead (7 so far; 18 allocations of 32 MiB or more on other threads)
+[host] vk: ASTC: 5389 regions, 226.8 M texels decoded on the GPU so far
+[host] vk_exec: R32_SFLOAT under a compare sampler: sampled through a depth twin in compute passes
+[host] vk_exec: depth twin 4x4x1 D32_SFLOAT for a compute pass's compare sampler
+[host] vk: deswizzle: 12293 regions, 397.0 MiB of block-linear storage deswizzled on the GPU so far
+[host] vk: headroom: a 64 MiB block of memory type 7 (texture pool) allocated ahead (8 so far; 18 allocations of 32 MiB or more on other threads)
+[host] nvn: SetLineWidth 4.5: lines are drawn 1 pixel wide
+[host] vk: ASTC: 6212 regions, 233.8 M texels decoded on the GPU so far
+[host] vk: deswizzle: 16393 regions, 431.4 MiB of block-linear storage deswizzled on the GPU so far
+[host] vk: headroom: a 64 MiB block of memory type 7 allocated ahead (9 so far; 19 allocations of 32 MiB or more on other threads)
+[host] nvn: packaged texture data: 1024 initializations, 1024 onto their own storage (copy skipped)
+[host] vk: ASTC: 7228 regions, 236.5 M texels decoded on the GPU so far
+[host] vk: ASTC: 8548 regions, 240.1 M texels decoded on the GPU so far
+[host] vk: deswizzle: 20556 regions, 463.2 MiB of block-linear storage deswizzled on the GPU so far
+[host] vk: ASTC: 9436 regions, 242.0 M texels decoded on the GPU so far
+[host] vk: ASTC: 10380 regions, 244.6 M texels decoded on the GPU so far
+[host] vk: deswizzle: 24612 regions, 473.4 MiB of block-linear storage deswizzled on the GPU so far
+[host] vk: ASTC: 12196 regions, 249.5 M texels decoded on the GPU so far
+[host] vk: ASTC: 12588 regions, 250.1 M texels decoded on the GPU so far
+[host] vk: headroom: a 64 MiB block of memory type 7 (texture pool) allocated ahead (10 so far; 19 allocations of 32 MiB or more on other threads)
+[host] nvn: packaged texture data: 2048 initializations, 2048 onto their own storage (copy skipped)
+[host] vk: deswizzle: 28676 regions, 518.5 MiB of block-linear storage deswizzled on the GPU so far
+[host] memory: 100000 guest reads checked by the layout, 3972 by the OS
+[host] memory: guest reads checked by the layout 103484, by the OS 4096
+[host] vk: headroom: a 64 MiB block of memory type 7 (texture pool) allocated ahead (11 so far; 19 allocations of 32 MiB or more on other threads)
+[host] mouse: the camera runs no direct hook; the mouse acts as the right stick
+[host] mouse: the camera runs a direct hook again; the mouse turns it directly
+[host] mouse: the camera runs no direct hook; the mouse acts as the right stick
+[host] mouse: the camera runs a direct hook again; the mouse turns it directly
+[host] mouse: the camera runs no direct hook; the mouse acts as the right stick
+[host] mouse: the camera runs a direct hook again; the mouse turns it directly
+[host] report: recorder: 17.6 ms per frame encoded, quality 35, 0 frames lost to a busy CPU
+[host] kernel: frame 1200: asynchronous preemption: 331 interrupted, 331 cores given up there; refused: 115 in a host call, 23 outside game code, 0 preemption disabled, 0 failed; 124447 waits ended in the first spin; SVC 0x36 0; cores given up at host call returns 36244
+[host] menu: 0.096 ms CPU per open frame (layout and recording, mean of 600)
+[host] vk: deswizzle: 33297 regions, 555.6 MiB of block-linear storage deswizzled on the GPU so far
+[host] vk: ASTC: 13687 regions, 254.3 M texels decoded on the GPU so far
+[host] vk: ASTC: 14631 regions, 256.8 M texels decoded on the GPU so far
+[host] vk: ASTC: 15503 regions, 259.2 M texels decoded on the GPU so far
+[host] vk: ASTC: 16447 regions, 261.8 M texels decoded on the GPU so far
+[host] vk: deswizzle: 36896 regions, 561.9 MiB of block-linear storage deswizzled on the GPU so far
+[host] vk: ASTC: 17607 regions, 263.9 M texels decoded on the GPU so far
+[host] vk: ASTC: 19047 regions, 267.8 M texels decoded on the GPU so far
+[host] nvn: packaged texture data: 4096 initializations, 4096 onto their own storage (copy skipped)
+[host] memory: guest reads checked by the layout 210094, by the OS 8192
+[host] vk: deswizzle: 40961 regions, 584.2 MiB of block-linear storage deswizzled on the GPU so far
